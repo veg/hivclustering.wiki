@@ -11,7 +11,7 @@ python3 scripts/hivnetworkannotate -t examples/lanl.tsv -n examples/network.json
 
 
 ## Arguments
-
+```
 -o, --output: Output the annotated JSON network file to. If not specified, the output will be written to standard output.
 -n, --network: The input network file to process. If not specified, the input will be read from standard input.
 -x, --missing: If desired, provide a value to inject for nodes that do not have an attribute value specified
@@ -23,6 +23,7 @@ python3 scripts/hivnetworkannotate -t examples/lanl.tsv -n examples/network.json
 -c, --csv: A CSV file with node attributes
 -f, --field: Describe an argument to be added to invididual nodes as "name" "label" "type" "transform"; currently supported types are "String", "enum", "Date", "Number"; transform must be specified as a lambda, an empty string to use an identity map, or a python style dict to specify an enum; "fulldate" is a predefined option to reformat the date using the default hivtrace-viz format
 -g, --fields-file: Read in fields from a JSON file
+```
 
 ## Author
 
